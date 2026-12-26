@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://r3naz.github.io/patty-tosquias-e-banhos/sitemap.xml
